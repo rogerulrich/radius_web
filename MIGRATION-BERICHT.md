@@ -170,7 +170,12 @@ Herkunft geprüft am 9.12.2026 per Wix-Medien-ID und Rückwärts-Bildersuche (Ya
 | **BIA-Bild** («Close up of Athlete's Body Composition Analysis …») | **Shutterstock**, über Wix gekauft | ❌ Wix-Lizenz gilt nur auf Wix → **ersetzt** |
 | **Erstberatung** (chrome_jjEzxeXbCI.png = Wix-Datei «Young Businesswomen_edited») | **Bildagentur** (Treffer auf Alamy), Name im Stil der Wix-Bibliothek | ❌ sehr wahrscheinlich Wix-Bild → **ersetzt** |
 | Reception_edited (Standorte), Receptionist_edited (Telefonische Beratung) | keine Quelle gefunden; wird auf vielen fremden Websites verwendet; Name im Stil der Wix-Bibliothek | ⚠️ wahrscheinlich Wix-Bild → **ersetzt** |
-| hands.jpg (Ernährungstherapie), breakfast_sweet.jpg (Webinare) | keine Quelle gefunden; vielfach im Netz, Bildgrösse typisch für Pixabay | ⚠️ wahrscheinlich frei, nicht bestätigt |
+| hands.jpg (Ernährungstherapie), breakfast_sweet.jpg (Webinare) | Pixabay (Treffer «Foto: Pixabay» bzw. «Frühstück Waffeln Obst – Kostenloses Foto auf Pixabay») | ✅ frei |
+| *Nicht verwendet:* aepfel, beetroot, brot, cherry, chia | Pixabay | ✅ frei |
+| *Nicht verwendet:* food-1146822_1280 | Dateiname im Pixabay-Format (Bild-Nr. 1146822), Suche ohne Quellenangabe | ✅ sehr wahrscheinlich frei |
+| *Nicht verwendet:* carrot, feigen | keine Quelle gefunden, vielfach im Netz, Bildgrösse typisch für Pixabay | ⚠️ wahrscheinlich frei, nicht bestätigt |
+| *Nicht verwendet:* Jolanda PF, external-file_edited (Logo), Farbwelt.bmp, IMG_5414_edited (graue Fläche) | eigene Dateien | ✅ frei (nicht hochgeladen) |
+| *Gelöscht:* BIA-Bild, chrome_jjEzxeXbCI, Reception_edited, Receptionist_edited, 12 Wix-Vorlagenbilder (inject-…) | Wix/Shutterstock | lokal entfernt |
 | Meeting Room, Hotline Consultant, Medical Consultation, Business Meeting, «A man looking …», Webinar- und Care-Bild des Originals | Wix-Bibliothek (Medien-ID `11062b_`) | ❌ bereits ersetzt |
 
 ---
