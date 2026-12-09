@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+const fams=['inter','inter-tight','hanken-grotesk','public-sans','work-sans','archivo','albert-sans','geist','arimo','schibsted-grotesk','instrument-sans'];
+window.__done=(async()=>{const S=[["Ihre Ernährungsberatung in Wauwil und Menziken",49,'L'],["Eine Anpassung der Ernährung kann in verschiedenen Krankheitssituationen",32,'B'],["Melinda Wessner & Jolanda Arnold",50,'L'],["Die passende Ernährung für sich zu finden ist gar nicht mal so einfach!",26,'B'],["RADIUS Praxis für Ernährung Glasiweg 3a 6242 Wauwil",16,'L']];
+const ref=[1090,1098,786,826,397];const c=document.createElement('canvas').getContext('2d');const out={};
+for(const f of fams){for(const w of [300,400]){try{const ff=new FontFace(f+'-'+w,`url(${f}-${w}.woff2)`);await ff.load();document.fonts.add(ff)}catch(e){}}
+ out[f]=S.map(([s,px,t],i)=>{const fam=t=='L'?(document.fonts.check(`12px "${f}-300"`)?f+'-300':f+'-400'):f+'-400';c.font=`${px}px "${fam}"`;return Math.round(c.measureText(s).width/ref[i]*1000)/10})}
+return JSON.stringify(out)})();
+</script>

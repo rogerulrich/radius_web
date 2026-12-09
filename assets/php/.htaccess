@@ -1,0 +1,15 @@
+# Nur das Formular-Skript ist von aussen aufrufbar.
+<IfModule mod_authz_core.c>
+    Require all denied
+    <Files "kontakt.php">
+        Require all granted
+    </Files>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+    <Files "kontakt.php">
+        Allow from all
+    </Files>
+</IfModule>
+Options -Indexes

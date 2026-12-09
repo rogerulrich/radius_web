@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /assets/php/
+
+Sitemap: https://www.radius-ernaehrung.ch/sitemap.xml

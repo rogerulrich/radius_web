@@ -1,0 +1,293 @@
+{
+ "logo-radius": {
+  "widths": [
+   313,
+   626
+  ],
+  "ratio": [
+   1182,
+   612
+  ],
+  "ext": "png",
+  "src": "originals/_edited.png"
+ },
+ "home-hero": {
+  "widths": [
+   800,
+   1440,
+   2000
+  ],
+  "ratio": [
+   3000,
+   1500
+  ],
+  "ext": "jpg",
+  "src": "originals/55JRU_7188_edited.jpg"
+ },
+ "home-hero-mobil": {
+  "widths": [
+   390,
+   780
+  ],
+  "ratio": [
+   1764,
+   926
+  ],
+  "ext": "jpg",
+  "src": "originals/55JRU_7188_edited_edited_edited.jpg"
+ },
+ "home-fruehstueck": {
+  "widths": [
+   618
+  ],
+  "ratio": [
+   618,
+   640
+  ],
+  "ext": "jpg",
+  "src": "originals/breakfast-1663295_960_720.jpg"
+ },
+ "ueber-hero": {
+  "widths": [
+   800,
+   853
+  ],
+  "ratio": [
+   853,
+   244
+  ],
+  "ext": "jpg",
+  "src": "originals/healthy.jpg"
+ },
+ "jolanda-arnold": {
+  "widths": [
+   551,
+   1102
+  ],
+  "ratio": [
+   3391,
+   3212
+  ],
+  "ext": "jpg",
+  "src": "originals/35JRU_7089.jpg"
+ },
+ "melinda-wessner": {
+  "widths": [
+   551,
+   1102
+  ],
+  "ratio": [
+   3326,
+   3120
+  ],
+  "ext": "jpg",
+  "src": "originals/39JRU_7118.jpg"
+ },
+ "zuw-hero": {
+  "widths": [
+   800,
+   980,
+   1960
+  ],
+  "ratio": [
+   2436,
+   1014
+  ],
+  "ext": "jpg",
+  "src": "originals/55JRU_7188_edited_edited.jpg"
+ },
+ "svde-label": {
+  "widths": [
+   180,
+   255
+  ],
+  "ratio": [
+   255,
+   255
+  ],
+  "ext": "jpg",
+  "src": "originals/svde_label_d_rgb_.jpg"
+ },
+ "zuw-team": {
+  "widths": [
+   438,
+   876
+  ],
+  "ratio": [
+   3551,
+   3648
+  ],
+  "ext": "jpg",
+  "src": "originals/61JRU_7206.jpg"
+ },
+ "zuw-team-mobil": {
+  "widths": [
+   390,
+   780
+  ],
+  "ratio": [
+   3523,
+   1637
+  ],
+  "ext": "jpg",
+  "src": "originals/61JRU_7206.jpg"
+ },
+ "ang-erstberatung": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   4340,
+   3648
+  ],
+  "ext": "jpg",
+  "src": "originals/1JRU_6824.jpg"
+ },
+ "ang-folge45": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   1667,
+   1401
+  ],
+  "ext": "jpg",
+  "src": "originals/two women taking to each other while holding pens_edited.jpg"
+ },
+ "ang-folge30": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   4341,
+   3648
+  ],
+  "ext": "jpg",
+  "src": "originals/53JRU_7179.jpg"
+ },
+ "ang-telefon": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   4100,
+   3445
+  ],
+  "ext": "jpg",
+  "src": "originals/33JRU_7086.jpg"
+ },
+ "ang-bia": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   4340,
+   3648
+  ],
+  "ext": "jpg",
+  "src": "originals/23JRU_7027.jpg"
+ },
+ "ang-schulung": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   3991,
+   3354
+  ],
+  "ext": "jpg",
+  "src": "originals/43JRU_7147.jpg"
+ },
+ "ang-therapie": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   1177,
+   989
+  ],
+  "ext": "jpg",
+  "src": "originals/hands.jpg"
+ },
+ "ang-webinare": {
+  "widths": [
+   295,
+   590
+  ],
+  "ratio": [
+   960,
+   807
+  ],
+  "ext": "jpg",
+  "src": "originals/breakfast_sweet.jpg"
+ },
+ "care-bild": {
+  "widths": [
+   447,
+   894
+  ],
+  "ratio": [
+   1280,
+   853
+  ],
+  "ext": "jpg",
+  "src": "originals/nutritional-supplement.jpg"
+ },
+ "standort-hero": {
+  "widths": [
+   800,
+   980,
+   1960
+  ],
+  "ratio": [
+   5472,
+   1694
+  ],
+  "ext": "jpg",
+  "src": "originals/59JRU_7200.jpg"
+ },
+ "webinare-bild": {
+  "widths": [
+   422,
+   844
+  ],
+  "ratio": [
+   960,
+   910
+  ],
+  "ext": "jpg",
+  "src": "originals/breakfast_sweet.jpg"
+ },
+ "partner-hero": {
+  "widths": [
+   800,
+   980,
+   1960
+  ],
+  "ratio": [
+   5213,
+   1799
+  ],
+  "ext": "jpg",
+  "src": "originals/41JRU_7144.jpg"
+ },
+ "pfgm-logo": {
+  "widths": [
+   314,
+   628
+  ],
+  "ratio": [
+   2040,
+   1163
+  ],
+  "ext": "jpg",
+  "src": "originals/PFGM_Logo_farbig.jpg"
+ }
+}

@@ -1,0 +1,15 @@
+# Werkzeug-Logs
+.gstack/
+
+# Grosse Arbeitsdateien (lokal behalten, nicht ins öffentliche Repo)
+originals/
+_dev/shots/
+_referenz/*.png
+_referenz/capture.log
+
+# Server-Konfiguration mit Passwörtern
+assets/php/config.php
+radius-config.php
+
+# Python-Cache
+__pycache__/

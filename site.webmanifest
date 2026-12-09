@@ -1,0 +1,11 @@
+{
+  "name": "RADIUS Praxis für Ernährung",
+  "short_name": "RADIUS",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#A2B9AF",
+  "background_color": "#F5F5F5",
+  "display": "browser"
+}

@@ -1,0 +1,1 @@
+(async()=>{for(let y=0;y<document.body.scrollHeight;y+=400){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,150));}window.scrollTo(0,0);await new Promise(r=>setTimeout(r,800));return document.body.scrollHeight;})()

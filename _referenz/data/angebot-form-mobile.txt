@@ -1,0 +1,32 @@
+SPAN 55,5636,227,35 futura-lt-w01-book,  26px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | Kontaktieren Sie uns
+SPAN 115,5700,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 57,5727,264,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [text name= ph= val= req=true]
+SPAN 127,5789,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 57,5816,264,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [text name= ph= val= req=true]
+SPAN 148,5878,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 57,5930,264,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [text name= ph= val= req=true]
+SELECT 55,6017,280,40 helvetica-w01-roman, 16px c=rgb(89, 89, 89) bg=rgb(255, 255, 255) bd=2px rgb(0, 0, 0) 2px rgb(0, 0, 0) rad=0px | [select-one name= ph= val= req=false]
+INPUT 57,6108,264,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [text name= ph= val= req=true]
+SPAN 104,6170,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+BUTTON 69,6207,38,16 helvetica-w01-roman, 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | 
+INPUT 107,6197,214,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [text name= ph=079 XXX XX XX val= req=true]
+SPAN 94,6259,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 57,6286,264,36 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [email name= ph= val= req=true]
+SPAN 305,6348,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 196,6376,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [radio name=ich_wuensche_die_beratung_am_standort ph= val=Beratungsräumlichkeiten Wauwil req=false]
+INPUT 196,6412,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [radio name=ich_wuensche_die_beratung_am_standort ph= val=Beratungsräumlichkeiten Gesundheitszentrum Menziken req=false]
+SPAN 232,6481,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 54,6518,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6554,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6590,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6638,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6698,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6746,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+INPUT 54,6794,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [checkbox name=Gewünschte Beratungsform ph= val=on req=false]
+SPAN 139,6859,5,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | *
+INPUT 196,6887,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [radio name=verfuegen_sie_ueber_eine_aerztliche_verordnung ph= val=Ja, ich bringe diese zur Beratung mit req=false]
+INPUT 196,6947,1,1 Helvetica, Arial, sa 13.3333px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [radio name=verfuegen_sie_ueber_eine_aerztliche_verordnung ph= val=Nein, ich nehme eine Beratung als Selbstzahlende/r in Anspruch req=false]
+LABEL 55,7016,137,17 helvetica-w01-roman, 14px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | Mein Beratungsthema
+TEXTAREA 57,7051,276,72 helvetica-w01-roman, 16px c=rgb(0, 0, 0) bg=rgba(0, 0, 0, 0) bd=0px rgb(0, 0, 0) 0px rgb(0, 0, 0) rad=0px | [textarea name= ph= val= req=false]
+BUTTON 55,7157,280,41 helvetica-w01-roman, 16px c=rgb(255, 255, 255) bg=rgb(0, 0, 0) bd=0px rgba(255, 255, 255, 0) 0px rgba(255, 255, 255, 0) rad=100px | 
+SPAN 167,7168,55,19 helvetica-w01-roman, 16px c=rgb(255, 255, 255) bg=rgba(0, 0, 0, 0) bd=0px rgb(255, 255, 255) 0px rgb(255, 255, 255) rad=0px | Senden

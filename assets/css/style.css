@@ -1,0 +1,880 @@
+/* ==========================================================================
+   RADIUS Praxis für Ernährung – Stylesheet
+   --------------------------------------------------------------------------
+   Masssystem: Alle Grössen in rem, abgeleitet von den Pixelmassen der
+   bisherigen Wix-Seite (1 rem = 16 px im Desktop-Raster von 980 px).
+   - ab 980 px Breite:   Desktop-Layout in Originalgrösse
+   - 640–979 px:         Desktop-Layout proportional verkleinert (Tablet)
+   - unter 640 px:       Handy-Layout (Wix-Mobil-Raster 320 px, skaliert)
+   Im Handy-Layout gilt ebenfalls: 1 rem = 16 px des 320-px-Rasters.
+   ========================================================================== */
+
+/* ---------- Schriften (lokal, keine Google-Fonts) ---------- */
+/* Helvetica (Wix-Lizenzschrift) -> zuerst die Helvetica Neue des Geräts
+   (Apple-Geräte), sonst die freie Geist (SIL Open Font License). */
+@font-face {
+  font-family: "Radius Sans";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: local("HelveticaNeue-Light"), local("Helvetica Neue Light"),
+       url("../fonts/geist-latin-300-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Radius Sans";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/geist-latin-ext-300-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Radius Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: local("HelveticaNeue"), local("Helvetica Neue"),
+       url("../fonts/geist-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Radius Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/geist-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Radius Sans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: local("HelveticaNeue-Medium"), local("Helvetica Neue Medium"),
+       url("../fonts/geist-latin-500-normal.woff2") format("woff2");
+}
+/* Proxima Nova (Wix-Lizenzschrift, Handy-Menü) -> freie Figtree (SIL OFL) */
+@font-face {
+  font-family: "Radius Menu";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/figtree-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Radius Menu";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/figtree-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Futura (Wix-Lizenzschrift) -> freie Jost (SIL Open Font License) */
+@font-face {
+  font-family: "Radius Display";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/jost-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Radius Display";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/jost-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* ---------- Farben (gemessen auf der Live-Seite) ---------- */
+:root {
+  --salbei: #A2B9AF;      /* Header, Footer, Flächen */
+  --schiefer: #5E7688;    /* Haupttextfarbe, Logo */
+  --rose-hell: #FFF5F0;   /* helle Fläche Startseite */
+  --sand: #DAB9A1;        /* Flächen Über uns / Angebot */
+  --greige: #DCD7D2;      /* Flächen Über uns / Zuweisende */
+  --hellgrau: #F5F5F5;    /* Seitenhintergrund, Textboxen */
+  --button-text: #50605C;
+  --schwarz: #000000;
+
+  --font: "Radius Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Radius Display", "Futura", "Century Gothic", sans-serif;
+
+  --raster: 61.25rem;     /* 980 px */
+}
+
+/* ---------- Skalierung ---------- */
+html { font-size: 16px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (min-width: 640px) and (max-width: 979.98px) {
+  html { font-size: calc(100vw / 63.75); }   /* 980-px-Raster + ca. 20 px Rand links/rechts */
+}
+@media (max-width: 639.98px) {
+  html { font-size: calc(100vw / 20); }
+}
+
+/* ---------- Basis ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--hellgrau);
+  color: var(--schiefer);
+  font-family: var(--font);
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; height: auto; }
+picture { display: contents; }
+h1, h2, h3, h4, h5, h6, p, ul, ol, figure { margin: 0; }
+a { color: inherit; }
+strong, b { font-weight: 400; }
+/* Wix setzt Fliesstext als künstlich fette Helvetica Light; Geist 400 ist ~1 % breiter */
+.fett { font-weight: 400; letter-spacing: -.012em; }
+button { font: inherit; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 1rem; top: -10rem; z-index: 1000;
+  background: #fff; color: var(--schiefer); padding: .5rem 1rem; font-size: 1rem;
+}
+.skip-link:focus { top: 1rem; }
+:focus-visible { outline: 2px solid var(--schiefer); outline-offset: 2px; }
+
+.raster { width: var(--raster); max-width: 100%; margin-inline: auto; position: relative; }
+.nur-mobil { display: none !important; }
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+.site-header { background: var(--salbei); position: sticky; top: 0; z-index: 50; }   /* Desktop: fixiert */
+.site-header .raster { height: 12rem; }              /* 192 px */
+.logo {
+  position: absolute; left: 1rem; top: .875rem;       /* 16 / 14 px */
+  width: 19.5625rem; height: 10.125rem;               /* 313 x 162 px */
+}
+.logo img { width: 100%; height: 100%; object-fit: contain; }
+.menu-toggle {
+  position: absolute; left: 56.125rem; top: 4.0625rem; /* 898 / 65 px */
+  width: 3.125rem; height: 3.125rem;                   /* 50 px */
+  padding: 0; border: 0; background: none; cursor: pointer; color: var(--schiefer);
+}
+.menu-toggle svg { width: 100%; height: 100%; fill: currentColor; display: block; }
+
+/* ---------- Menü: Desktop = Schublade von rechts (550 px) ---------- */
+.menu {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 900;
+  width: 34.375rem;                                    /* 550 px */
+  background: var(--hellgrau);
+  box-shadow: -.25rem 0 .75rem rgba(0, 0, 0, .06);
+  transform: translateX(100%); visibility: hidden;
+  transition: transform .4s ease, visibility 0s linear .4s;
+  overflow-y: auto;
+}
+.menu.ist-offen { transform: none; visibility: visible; transition: transform .4s ease; }
+.menu-close {
+  position: absolute; left: 2.5rem; top: 2.5rem;       /* 40 / 40 px */
+  width: 2.5rem; height: 2.5rem; padding: 0;
+  border: 0; background: none; cursor: pointer; color: #000;
+}
+.menu-close svg { width: 100%; height: 100%; fill: currentColor; display: block; }
+.menu ul {
+  list-style: none; margin: 8.5625rem 2.375rem 2rem 2.5625rem; padding: 0;   /* 137 / 41 px */
+  background: rgba(220, 215, 210, .76);
+}
+.menu a {
+  display: block; padding: .125rem 0 .125rem 2.5rem;  /* 2 / 40 px */
+  font-size: 2rem; line-height: 3rem;                 /* 32 / 48 px */
+  text-decoration: none; color: var(--schiefer); white-space: nowrap;
+}
+.menu a[aria-current="page"] { background: var(--sand); }
+.menu-overlay { position: fixed; inset: 0; z-index: 899; display: none; }
+body.menu-offen .menu-overlay { display: block; }
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer { background: var(--salbei); }
+.site-footer .raster {
+  display: grid; grid-template-columns: 22.4375rem 21.25rem auto;  /* 359 / 340 px */
+  padding: 2.5625rem 0 3.625rem 4.6875rem;                         /* 41 / 58 / 75 px */
+}
+.site-footer address { font-style: normal; font-size: 1rem; line-height: 1.5; }
+.site-footer address span { display: block; }
+.site-footer a { color: var(--schiefer); }
+.site-footer .footer-links { font-size: 1rem; line-height: 1.3; margin-top: -.125rem; }
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font-family: var(--font); font-weight: 300; font-size: 1.25rem; letter-spacing: .125rem;
+  color: var(--button-text); text-decoration: none;
+  background: var(--greige); border: 1px solid var(--button-text);
+  padding: 0 .75rem; height: 2.8125rem; min-width: 12.6875rem;   /* 45 / 203 px */
+  transition: background-color .2s ease, color .2s ease;
+}
+.btn::after {
+  content: ""; width: .3em; height: .3em; border: solid currentColor; border-width: 0 .09em .09em 0;
+  transform: rotate(-45deg); margin-left: -.15em;
+}
+.btn:hover { background: #53625F; color: var(--hellgrau); }
+
+/* ==========================================================================
+   Startseite
+   ========================================================================== */
+.home-hero { height: 41.25rem; overflow: hidden; }   /* 660 px */
+.home-hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+
+.home-intro { background: var(--rose-hell); padding: 2.75rem 0 2.75rem; }
+.home-intro h1 {
+  font-weight: 300; font-size: 3.0625rem; line-height: 1.4; letter-spacing: -.05em;   /* 49 px */
+  white-space: nowrap;
+}
+.home-intro p {
+  font-weight: 400; letter-spacing: -.012em; font-size: 2rem; line-height: 1.4;                                 /* 32 px */
+  width: 59rem; margin-top: .9rem;
+}
+
+.home-team { background: var(--salbei); padding: 2.8125rem 0 5.5rem; text-align: center; }
+.home-team h2 { font-weight: 300; font-size: 3.125rem; line-height: 1.2; }            /* 50 px */
+.home-team .titel { font-size: 2.5rem; line-height: 1.2; }                            /* 40 px */
+.home-team .adressen { display: grid; grid-template-columns: 24.75rem 24.75rem; justify-content: center; margin-top: 4.5rem; }
+.home-team address { font-style: normal; font-size: 2.5rem; line-height: 1.2; }
+.home-team address span, .home-team address a { display: block; width: max-content; margin-inline: auto; }
+
+.home-teaser { background: var(--salbei); padding: 6.4375rem 0 4.75rem; }
+.home-teaser .raster { height: 41.0625rem; }                     /* 657 px = Bildhöhe */
+/* Bogenform: Ellipse oben (Höhe 37.2 % des Bildes), wie die Wix-Maske */
+.bogen {
+  position: absolute; left: 0; top: 0; width: 39.6875rem; height: 41.0625rem;  /* 635 x 657 px */
+  border-radius: 50% 50% 0 0 / 37.2% 37.2% 0 0; overflow: hidden;
+}
+.bogen img { width: 100%; height: 100%; object-fit: cover; }
+.home-teaser .box {
+  position: absolute; left: 31.4375rem; top: 9.5rem; width: 29.75rem; height: 31.5625rem;  /* 503/152, 476x505 */
+  background: var(--hellgrau); padding: 1.625rem 2.5rem 0 1.125rem;
+  font-weight: 400; letter-spacing: -.012em; font-size: 1.625rem; line-height: 1.4;      /* 26 px */
+}
+.home-teaser .box p + p { margin-top: 2.25rem; }
+.home-teaser .box .btn { position: absolute; left: 50%; transform: translateX(-50%); bottom: 2.625rem; white-space: nowrap; }
+
+/* ==========================================================================
+   Handy-Layout (< 640 px): Werte aus dem Wix-Mobil-Raster (320 px)
+   ========================================================================== */
+@media (max-width: 639.98px) {
+  .nur-desktop { display: none !important; }
+  .nur-mobil { display: revert !important; }
+  .raster { width: 100%; }
+
+  .site-header { position: relative; }                         /* Handy: nicht fixiert */
+  .site-header .raster { height: 10.125rem; }                 /* 162 px */
+  .logo { left: 2.375rem; top: 1.4375rem; width: 13.75rem; height: 7.125rem; }   /* 38/23, 220x114 */
+  .menu-toggle { left: 16.375rem; top: .5rem; width: 3.125rem; height: 3.125rem; color: #000; }  /* 262/8, 50 px */
+  .menu-toggle svg { display: none; }
+  .menu-toggle::before {
+    content: ""; position: absolute; left: .9375rem; top: 1.0625rem; width: 1.25rem; height: .1875rem;  /* 3 Linien 20 x 3 px */
+    background: currentColor; box-shadow: 0 .5rem 0 currentColor, 0 1rem 0 currentColor;
+  }
+
+  /* Handy-Menü: Vollbild, zentriert, Trennlinien */
+  .menu {
+    width: auto; left: 0; background: var(--salbei); box-shadow: none;
+    transform: none; opacity: 0;
+    transition: opacity .3s ease, visibility 0s linear .3s;
+  }
+  .menu.ist-offen { opacity: 1; transition: opacity .3s ease; }
+  .menu-close { left: auto; right: 1.375rem; top: 1.4375rem; width: 1.0625rem; height: 1.0625rem; }  /* X ca. 12 px, fett */
+  .menu-close svg { display: none; }
+  .menu-close::before, .menu-close::after {
+    content: ""; position: absolute; left: 50%; top: 50%; width: 1rem; height: .1875rem;
+    background: currentColor; transform: translate(-50%, -50%) rotate(45deg);
+  }
+  .menu-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
+  .menu ul { margin: 5rem 0 2rem; background: none; text-align: center; }
+  .menu li + li::before {
+    content: ""; display: block; width: 10rem; height: 1px; margin: 0 auto;   /* 160 px */
+    background: var(--button-text);
+  }
+  .menu li:last-child::before { width: 10rem; }
+  .menu a {
+    display: inline-block; padding: 0; line-height: 2.6875rem;              /* 43 px Abstand */
+    font-family: "Radius Menu", var(--font); font-size: 1rem; letter-spacing: .125rem;
+    color: #000;
+  }
+  .menu a[aria-current="page"] { background: none; color: var(--button-text); }
+
+  .site-footer .raster { display: block; padding: .75rem 0 1.5rem 2.5rem; }
+  .site-footer address + address { margin-top: 2.25rem; }
+  .site-footer .footer-links { margin-top: .5625rem; }
+
+  .btn { font-size: .9375rem; letter-spacing: .09375rem; height: 2.5rem; min-width: 9.875rem; padding: 0 .75rem; }   /* 158 x 40 px */
+
+  .home-hero { height: 10.5rem; }                             /* 168 px */
+  .home-intro { padding: 2rem 1.25rem 1.5rem; }
+  .home-intro h1 { font-size: 1.375rem; letter-spacing: -.05em; width: 15.125rem; white-space: normal; }      /* 22 px */
+  .home-intro p { font-size: .875rem; width: 17.4375rem; margin-top: 1rem; }              /* 14 px */
+
+  .home-team { padding: 1.1875rem 1.25rem 1.25rem; }
+  .home-team h2 { font-size: 1.0625rem; }                    /* 17 px */
+  .home-team .titel { font-size: .9375rem; }                  /* 15 px */
+  .home-team .adressen { grid-template-columns: 1fr 1fr; margin-top: 1.5rem; }
+  .home-team address { font-size: .9375rem; }
+  .home-team address span, .home-team address a { margin: 0; }
+  .home-team address:last-child { text-align: right; }
+  .home-team address:last-child span, .home-team address:last-child a { margin-left: auto; }
+
+  .home-teaser { padding: 0 1.25rem 1.25rem; }
+  .home-teaser .raster { height: auto; }
+  .bogen { position: relative; width: 100%; height: 21.5rem; }   /* 280 x 344 px */
+  .home-teaser .box { position: relative; left: 0; top: 0; width: 100%; height: 16.9375rem; padding: 1.3125rem 1.25rem 0 .875rem; font-size: .875rem; }
+  .home-teaser .box p + p { margin-top: 1.2rem; }
+  .home-teaser .box .btn { bottom: 1.125rem; }
+}
+
+/* ==========================================================================
+   Gemeinsame Bausteine für Unterseiten
+   ========================================================================== */
+.btn-klein {
+  font-size: .875rem; letter-spacing: .0875rem; height: 2.5rem; min-width: 10.5rem;   /* 14 px, 168 x 40 px */
+  background: #C3D2CE; cursor: pointer;
+}
+.text-schwarz { color: #000; }
+
+/* Lightbox (Popup), z. B. Lebenslauf */
+.lightbox {
+  border: 0; padding: 0; margin: 0 auto; background: none;
+  width: 53.875rem; max-width: 100vw; height: 100vh; max-height: 100vh;   /* 862 px */
+  color: #000;
+}
+.lightbox::backdrop { background: rgba(0, 0, 0, 0); }
+.lightbox-inhalt {
+  position: relative; min-height: 100%; background: var(--rose-hell);
+  padding: 4.25rem 3.5625rem 3rem;                                       /* 57 px links */
+  font-size: 1rem; line-height: 1.5;
+}
+.lightbox h3 { font-weight: 400; font-size: 1.25rem; line-height: 1.5; margin-top: 1.5rem; }
+.lightbox h3:first-of-type { margin-top: 0; }
+.lightbox dt { font-weight: 400; }
+.lightbox dd { margin: 0; }
+.lightbox ul { margin: 0; padding-left: 1.8125rem; }
+.lightbox-close {
+  position: absolute; right: 1.5rem; top: 1.5rem; width: 2rem; height: 2rem;
+  border: 0; background: none; cursor: pointer; color: #000;
+}
+.lightbox-close::before, .lightbox-close::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 1.5rem; height: 1px; background: currentColor;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.lightbox-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
+body.dialog-offen { overflow: hidden; }
+
+/* ==========================================================================
+   Über uns
+   ========================================================================== */
+.uu-intro { background: var(--salbei); overflow: hidden; }
+.uu-intro .raster { height: 47.375rem; }                              /* 758 px */
+.uu-hero { position: absolute; left: 0; top: 0; width: 61.25rem; height: 17.6875rem; z-index: 1; }  /* 980 x 283 */
+.uu-hero img { width: 100%; height: 100%; object-fit: cover; }
+.uu-box {
+  position: absolute; left: 10.3125rem; top: 6.8125rem; height: 40.5625rem;   /* 165 / 109 px, 649 px hoch */
+  width: calc(50vw + 20.3125rem);                                              /* bis an den rechten Rand */
+  background: var(--sand); padding: 13.0625rem 0 0 3.6875rem;                  /* Text 209 / 59 px */
+}
+.uu-box h1 { font-weight: 400; font-size: 2.5rem; line-height: 1.225; letter-spacing: -.012em; }     /* 40 px */
+.uu-box p { width: 45.25rem; margin-top: 3.0625rem; font-size: 1.25rem; line-height: 1.8; color: #000; }  /* 20/36 px */
+
+.person { color: #000; }
+.person-jolanda { background: var(--greige); }
+.person-melinda { background: #EBE5D6; border-bottom: .6875rem solid var(--salbei); }
+.person .raster { position: relative; }
+.person-jolanda .raster { height: 102.3125rem; }                      /* 1637 px */
+.person-melinda .raster { height: 99.5rem; }                          /* 1592 px */
+.person-foto { position: absolute; width: 34.4375rem; height: 35rem; border-radius: 50%; overflow: hidden; background: #fff; }
+.person-foto img { width: 100%; height: 100%; object-fit: cover; }
+.person-kopf { position: absolute; width: 37.5rem; text-align: center; }   /* 600 px breit, zentriert um Achse */
+.person-kopf h2 { font-weight: 300; font-size: 2.375rem; line-height: 1.2; }                 /* 38 px */
+.person-titel { font-weight: 400; letter-spacing: -.012em; font-size: 1.125rem; line-height: 1.28; margin-top: .25rem; }  /* 18 px */
+.person-text { position: absolute; font-size: 1.25rem; line-height: 1.5; text-align: justify; hyphens: manual; }   /* 20/30 px */
+.person-text p + p { margin-top: 1.875rem; }
+.person-text ul { margin: 0; padding-left: 2.25rem; text-align: left; }
+.person-kontakt { position: absolute; width: 37.5rem; display: flex; justify-content: center; align-items: center; font-size: 1.125rem; line-height: 2.025; }
+.person-kontakt a { color: #000; }
+.trenner { display: inline-block; width: .375rem; height: 1.25rem; margin: 0 2.25rem; border-left: 1px solid #938F8C; border-right: 1px solid #938F8C; }
+.person-cv, .person-li { position: absolute; width: 20rem; text-align: center; }
+.person-li a { display: inline-block; width: 1.5625rem; height: 1.5625rem; color: #000; }
+.person-li svg { width: 100%; height: 100%; fill: currentColor; }
+
+/* Positionen Desktop (gemessen; x relativ zum 980-px-Raster) */
+.person-jolanda .person-foto { left: 25.75rem; top: 1.5625rem; }                 /* 412 / 25 */
+.person-jolanda .person-kopf { left: 23.1875rem; top: 40.3125rem; }              /* Achse 671 / 645 */
+.person-jolanda .person-text { left: 17.8125rem; top: 50.625rem; width: 46.125rem; }   /* 285 / 810, 738 breit */
+.person-jolanda .person-kontakt { left: 23.375rem; top: 88.75rem; }             /* Tel endet bei 652 / 1426 */
+.person-jolanda .person-cv { left: 32.8125rem; top: 92.25rem; }                  /* Achse 685 / 1476 */
+.person-jolanda .person-li { left: 33.3125rem; top: 96.625rem; }                 /* Achse 693 / 1546 */
+.person-melinda .person-foto { left: 2.625rem; top: 1.8125rem; height: 34.3125rem; }   /* 42 / 29, 551 x 549 */
+.person-melinda .person-kopf { left: .5625rem; top: 37.875rem; }                 /* Achse 309 / 606 */
+.person-melinda .person-text { left: -2.6875rem; top: 46.0625rem; width: 46.5rem; }    /* -43 / 737, 744 breit */
+.person-melinda .person-kontakt { left: .0625rem; top: 88rem; }                 /* Tel endet bei 279 / 1414 */
+.person-melinda .person-cv { left: 9.4375rem; top: 91.8rem; }                    /* Achse 311 / 1469 */
+.person-melinda .person-li { left: 9.1875rem; top: 95.8125rem; }                 /* Achse 307 / 1533 */
+
+@media (max-width: 639.98px) {
+  .lightbox { width: 100vw; }
+  .lightbox-inhalt { padding: 3.5rem 1.25rem 2rem; font-size: .9375rem; }
+
+  .uu-intro .raster { height: auto; padding-top: 1.25rem; }
+  .uu-hero { position: relative; left: auto; top: auto; width: 17.5rem; height: 5.0625rem; margin: 0 auto; }   /* 280 x 81 */
+  .uu-box { position: relative; left: auto; top: auto; width: 100%; height: 34.125rem; margin-top: .625rem; padding: 1.875rem 1.25rem 0 1.875rem; }  /* 546 px */
+  .uu-box h1 { font-size: 1.25rem; line-height: 1.17; width: 11rem; }
+  .uu-box p { width: 16.1875rem; margin-top: .875rem; font-size: .9375rem; line-height: 1.8; }   /* 15/27 */
+
+  .person .raster { height: auto; padding: 2.0625rem 1.25rem 2.25rem; display: flex; flex-direction: column; align-items: center; }
+  .person-melinda .raster { padding-top: 1.125rem; }
+  .person-melinda { border-bottom: 0; }
+  .person .person-foto, .person .person-kopf, .person .person-text, .person .person-kontakt, .person .person-cv, .person .person-li { position: static; left: auto; top: auto; }
+  .person .person-foto { width: 17.5rem; height: 17.75rem; }                   /* 280 x 284 */
+  .person-melinda .person-foto { height: 16.4375rem; }                         /* 280 x 263 */
+  .person .person-kopf { width: 100%; margin-top: 1.4375rem; }
+  .person-kopf h2 { font-size: 1.625rem; }                                      /* 26 px */
+  .person-titel { font-size: .9375rem; line-height: 1.25; max-width: 13.5rem; margin: .875rem auto 0; }
+  .person .person-text { width: 15.375rem; margin-top: 1.125rem; font-size: .9375rem; text-align: left; }   /* 246 px, 15/22.5 */
+  .person-text p + p { margin-top: 1.5rem; }
+  .person-text ul { padding-left: 1.6875rem; }
+  .person .person-kontakt { width: 100%; flex-direction: column; margin-top: 2.5rem; line-height: 1.8; }
+  .trenner { display: none; }
+  .person .person-cv { width: 100%; margin-top: 1.25rem; }
+  .person .person-li { width: 100%; margin-top: 1.125rem; }
+}
+
+/* ==========================================================================
+   Zuweisende
+   ========================================================================== */
+.seite-zuweisende main { background: var(--salbei); }
+.zw-hero .raster { padding-top: .625rem; }                          /* 10 px */
+.zw-hero img { width: 61.25rem; height: 25.5rem; object-fit: cover; }   /* 980 x 408 */
+.zw-info { background: var(--greige); color: #000; }
+.zw-info .raster { padding: 2.3125rem 0 1.6875rem 2.3125rem; }      /* 37 px */
+.zw-info h1 { font-weight: 300; font-size: 3.5rem; line-height: 1.23; }           /* 56 px */
+.zw-text { width: 56.25rem; margin-top: 2.25rem; font-size: 1.125rem; line-height: 1.8; }   /* 18/32.4 */
+.zw-text p + p { margin-top: 2rem; }
+.zw-text ul { margin: 2rem 0 0; padding-left: 2rem; }
+.zw-label { position: absolute; left: 50rem; top: 1.1875rem; width: 11.1875rem; height: 10.9375rem; }  /* 800/19, 179 x 175 */
+.zw-label img { width: 100%; height: 100%; object-fit: cover; }
+.zw-zusammenarbeit { background: var(--sand); color: #000; }
+.zw-zusammenarbeit .raster {
+  display: grid; grid-template-columns: 27.375rem 1fr; column-gap: .9375rem;       /* Bild 438 px */
+  grid-template-areas: "bild titel" "bild text";
+  grid-template-rows: auto 1fr; padding: 1.125rem 0 .875rem;                       /* 18 px */
+}
+.zw-bild { grid-area: bild; width: 27.375rem; height: 28.125rem; }                  /* 438 x 450 */
+.zw-bild img { width: 100%; height: 100%; object-fit: cover; }
+.zw-zusammenarbeit h2 { grid-area: titel; font-weight: 300; font-size: 2.375rem; line-height: 1.24; width: 28.5rem; margin-top: 2rem; }  /* 38 px */
+.zw-text2 { grid-area: text; width: 31.25rem; margin: 2.75rem 0 0 .3125rem; font-size: 1.125rem; line-height: 1.8; }
+.zw-text2 p + p { margin-top: 2rem; }
+
+@media (max-width: 639.98px) {
+  .zw-hero .raster { padding: 0 1.25rem .625rem; }
+  .zw-hero img { width: 17.5rem; height: 7.3125rem; }                 /* 280 x 117 */
+  .zw-info .raster { padding: 1.25rem 1.25rem 2.5625rem; display: flex; flex-direction: column; }
+  .zw-info h1 { font-size: 1.875rem; line-height: 1.23; }            /* 30 px */
+  .zw-text { width: 100%; margin-top: .8rem; font-size: .875rem; }   /* 14/25.2 */
+  .zw-text p + p { margin-top: 1.5rem; }
+  .zw-text ul { margin-top: 1.5rem; padding-left: 1.5625rem; }
+  .zw-label { position: static; width: 11.25rem; height: 11.25rem; margin: 1.5rem auto 0; }   /* 180 px */
+  .zw-zusammenarbeit { margin-top: 2.9375rem; }
+  .zw-zusammenarbeit .raster { display: block; padding: 1.8125rem 0 1.5rem; }
+  .zw-zusammenarbeit h2 { width: 15rem; margin: 0 1.25rem; font-size: 1.25rem; }      /* 20 px */
+  .zw-bild { width: 100%; height: 9.3125rem; margin-top: 1rem; }      /* 320 x 149 */
+  .zw-text2 { width: auto; margin: 1rem 1.25rem 0; font-size: .9375rem; }   /* 15/27 */
+  .zw-text2 p + p { margin-top: 1.6875rem; }
+}
+
+/* ==========================================================================
+   Angebot
+   ========================================================================== */
+.an-intro { background: var(--sand); color: #000; }
+.an-intro .raster { height: 33.875rem; }                                   /* 542 px */
+.an-intro h1 {
+  position: absolute; left: 1.375rem; top: 3.125rem;                      /* 22 / 50 px */
+  font-weight: 400; font-size: 3.5rem; line-height: 1; letter-spacing: -.05em; color: var(--schiefer);
+}
+.an-verordnung { position: absolute; left: 1.25rem; top: 8.3125rem; display: flex; align-items: flex-start; }
+.an-icon { width: 5.625rem; height: 5.25rem; color: var(--schiefer); flex: none; margin-top: .25rem; }   /* 90 x 84 */
+.an-verordnung p { width: 43.4375rem; margin: .875rem 0 0 2.3125rem; font-size: 1.25rem; line-height: 1.5; }   /* x 143, 695 breit */
+.an-text { position: absolute; left: .3125rem; top: 17.5rem; width: 58.25rem; font-size: 1.25rem; line-height: 1.5; }   /* x 5 / 280 */
+.an-text .an-termin { margin-top: 1.875rem; }
+.an-text ul { margin: 0; padding-left: 2.25rem; width: 60.4375rem; }
+.an-text a { color: #000; }
+
+.an-tarife { background: var(--salbei); padding: 2.5625rem 0 2.875rem; color: #000; }
+.an-tarife h2 {
+  width: var(--raster); margin: 0 auto; padding-left: 1.375rem;
+  font-weight: 400; font-size: 1.875rem; line-height: 1.2; letter-spacing: -.04em; color: var(--schiefer);
+}
+.kacheln {
+  list-style: none; margin: 3.0625rem auto 0; padding: 0;
+  width: 81.25rem; display: grid; grid-template-columns: repeat(4, 18.4375rem);  /* 4 x 295, Abstand 40 */
+  column-gap: 2.5rem; row-gap: 3.1875rem;
+}
+.kachel { display: flex; flex-direction: column; }
+.kachel picture, .kachel > img { display: block; }
+.kachel img { width: 18.4375rem; height: 15.5rem; object-fit: cover; }         /* 295 x 248 */
+.kachel-text { position: relative; height: 20.25rem; background: var(--hellgrau); padding: 2.3125rem 1.1875rem 0; }  /* 324 px */
+.kachel h3 { font-weight: 300; font-size: 1.25rem; line-height: 1.3; letter-spacing: -.01em; }
+.kachel-info, .kachel-preis { font-size: 1rem; line-height: 1.8; }
+.kachel-info { margin-top: 2.5rem; }
+.kachel-info + .kachel-info { margin-top: 1.5rem; }
+.kachel-preis { margin-top: 1.8125rem; }
+.kachel-preis-oben { margin-top: 2.5rem; }
+.kachel:nth-child(2) .kachel-preis-oben, .kachel:nth-child(3) .kachel-preis-oben { margin-top: 4.125rem; }
+.kachel-unten { position: absolute; left: 1.1875rem; right: 1.1875rem; top: 9.75rem; margin: 0; }
+.btn-kachel {
+  position: absolute; left: 1.1875rem; bottom: .875rem;
+  font-size: .875rem; letter-spacing: .0875rem; height: 2.5rem; min-width: 8.8125rem;   /* 141 x 40 */
+}
+
+/* Kontaktformular */
+.an-kontakt { background: #C9C3B1; padding: 4.3125rem 0 3.3125rem; scroll-margin-top: 12rem; }
+.formular-box {
+  width: 33.75rem; margin-left: calc(50% - 30.625rem + 10.9375rem);      /* 540 breit, Raster-x 175 */
+  background: #fff; color: #000; padding: 1.625rem 1.5rem 1.5rem;
+}
+.formular-box h2 { font-family: var(--font-display); font-weight: 400; font-size: 1.875rem; line-height: 1.5; }
+.formular { margin-top: 1rem; font-size: .875rem; line-height: 1.2; }
+.formular fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.formular legend { padding: 0; }
+.formular .f-feld { margin-top: 1.5rem; }
+.f-zeile.f-zwei { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+.formular .f-zeile .f-feld { margin-top: 0; }
+.f-feld > label, .f-feld > legend { display: block; }
+.formular input[type=text], .formular input[type=email], .formular input[type=tel], .formular select, .formular textarea {
+  display: block; width: 100%; height: 2.375rem; margin-top: .5rem; padding: 0 .375rem;
+  font: inherit; font-size: 1rem; color: #000; background: #fff;
+  border: 0; border-bottom: 2px solid #000; border-radius: 0; appearance: none;
+}
+.formular textarea { height: 5.75rem; padding: .375rem; resize: vertical; }
+.formular select {
+  padding-right: 1.75rem; cursor: pointer;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23000' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right .5rem center / .75rem;
+}
+.formular input:focus-visible, .formular select:focus-visible, .formular textarea:focus-visible { outline: 2px solid var(--schiefer); outline-offset: 2px; }
+.f-datum-felder { display: grid; grid-template-columns: 6.9375rem 13.875rem 6.9375rem; justify-content: space-between; margin-top: .5rem; }
+.f-datum-felder label { display: block; }
+.f-telefon { display: flex; align-items: flex-end; border-bottom: 2px solid #000; margin-top: .5rem; }
+.f-telefon select, .f-telefon input[type=tel] { border-bottom: 0; margin-top: 0; }
+.f-telefon select { width: 6rem; flex: none; }
+.formular .f-auswahl label { display: block; position: relative; padding-left: 1.625rem; margin-top: 1.1875rem; line-height: 1.2; cursor: pointer; }
+.formular .f-auswahl legend + label { margin-top: .75rem; }
+.f-auswahl input { position: absolute; left: 0; top: 0; width: 1rem; height: 1rem; margin: 0; accent-color: #000; }
+.formular .f-datenschutz label { margin-top: 0; line-height: 1.4; }
+.f-datenschutz a { color: #000; }
+.pflicht { margin-left: -.125rem; }
+.f-fehler { margin-top: .375rem; color: #A4262C; font-size: .8125rem; }
+.f-feld.ist-fehler input[type=text], .f-feld.ist-fehler input[type=email], .f-feld.ist-fehler select,
+.f-feld.ist-fehler .f-telefon { border-bottom-color: #A4262C; }
+.f-meldung { margin-bottom: 1.5rem; padding: .875rem 1rem; font-size: 1rem; line-height: 1.5; background: var(--rose-hell); border-left: 3px solid #A4262C; }
+.f-meldung.ist-ok { border-left-color: var(--salbei); }
+.f-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.f-senden {
+  display: block; margin-top: 2.125rem; width: 9.25rem; height: 2.5625rem;           /* 148 x 41 */
+  font: inherit; font-size: 1rem; color: #fff; background: #000; border: 0; border-radius: 100px; cursor: pointer;
+}
+.f-senden:hover { background: #333; }
+.f-senden[disabled] { opacity: .6; cursor: wait; }
+
+@media (max-width: 639.98px) {
+  .an-intro .raster { height: 35.6875rem; }                            /* 571 px */
+  .an-intro h1 { left: 1.25rem; top: 1rem; font-size: 1.875rem; }
+  .an-verordnung { left: 1.25rem; top: 4.0625rem; }
+  .an-icon { width: 3.5rem; height: 3.25rem; }
+  .an-verordnung p { width: 12.0625rem; margin: 0 0 0 .75rem; font-size: .9375rem; }
+  .an-text { left: 1.125rem; top: 11.1875rem; width: 17.125rem; font-size: .9375rem; }
+  .an-text .an-termin { margin-top: 1.5rem; }
+  .an-text ul { padding-left: 1.6875rem; width: auto; }
+
+  .an-tarife { padding: 1.1875rem 0 1.25rem; }
+  .an-tarife h2 { width: 11.875rem; margin: 0 0 0 2.3125rem; padding: 0; font-size: 1.875rem; }
+  .kacheln { width: 15.125rem; grid-template-columns: 1fr; margin-top: 1.5rem; row-gap: 1.25rem; }   /* 242 px */
+  .kachel img { width: 15.125rem; height: 16rem; }                    /* 242 x 256 */
+  .kachel-text { height: auto; min-height: 19.4375rem; padding: 1.25rem 1.0625rem 4.5rem; }   /* 311 px */
+  .kachel h3 { font-size: 1rem; }
+  .kachel-info { margin-top: 1.5rem; }
+  .kachel-preis-oben, .kachel:nth-child(2) .kachel-preis-oben, .kachel:nth-child(3) .kachel-preis-oben { margin-top: 3rem; }
+  .kachel-unten { position: static; margin-top: 4rem; }
+  .btn-kachel { left: 1.0625rem; bottom: 1.375rem; }
+
+  .an-kontakt { background: #fff; padding: 0; }
+  .formular-box { width: auto; margin: 0; padding: 1.5625rem 1.25rem 1.5rem; }
+  .formular-box h2 { font-size: 1.625rem; }
+  .f-zeile.f-zwei { grid-template-columns: 1fr; }
+  .f-zeile .f-feld + .formular .f-feld { margin-top: 1.5rem; }
+  .formular input[type=text], .formular input[type=email], .formular input[type=tel], .formular select { height: 2.5rem; }
+  .f-datum-felder { grid-template-columns: 1fr; row-gap: .75rem; }
+  .f-senden { width: 100%; }
+}
+.formular input, .formular select, .formular textarea, .f-meldung { scroll-margin-top: 13rem; }
+@media (max-width: 639.98px) { .formular input, .formular select, .formular textarea, .f-meldung { scroll-margin-top: 1rem; } }
+
+/* ==========================================================================
+   RADIUS Care
+   ========================================================================== */
+.care-intro { background: #EBE5D6; color: #000; }
+.care-intro .raster { height: 67.375rem; }                                /* 1078 px */
+.care-intro h1 {
+  position: absolute; left: 1.75rem; top: 3.875rem;
+  font-weight: 400; font-size: 3.5rem; line-height: 1; letter-spacing: -.05em; color: var(--schiefer);
+}
+.care-intro p, .care-intro li { font-size: 1.125rem; line-height: 1.8; }   /* 18/32.4 */
+.care-p1 { position: absolute; left: 1.75rem; top: 10.3125rem; width: 46.5625rem; }
+.care-bild { position: absolute; left: 1.75rem; top: 15rem; width: 27.9375rem; height: 18.625rem; }   /* 447 x 298 */
+.care-bild img { width: 100%; height: 100%; object-fit: cover; }
+.care-p2 { position: absolute; left: 30.9375rem; top: 17rem; width: 27rem; }
+.care-text { position: absolute; left: 1.75rem; top: 35.875rem; width: 58rem; }
+.care-text ul { margin: 2rem 0 0; padding-left: 2rem; }
+.care-schulen { margin-top: 1.75rem; }
+.care-kontakt { margin-top: 2.125rem; }
+.care-kontakt a { color: #000; }
+
+.care-dienste { background: var(--salbei); padding: 2.9375rem 0 3.8rem; color: #000; text-align: center; }
+.care-dienste h2 { width: 57rem; margin-left: calc(50% - 30.625rem - .6rem); white-space: nowrap; font-weight: 300; font-size: 3.5rem; line-height: 1.2; letter-spacing: -.05em; color: var(--button-text); }
+.dienste {
+  list-style: none; margin: 3.4rem auto 0; padding: 0; width: 59.0625rem;      /* 945 px */
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5625rem 1.75rem;
+}
+.dienste li { width: 18.4375rem; height: 16.375rem; background: #CEB9A4; padding: 1.625rem 1.5625rem 0; }   /* 295 x 262 */
+.dienste svg { width: 3.75rem; height: 3.75rem; fill: none; stroke: var(--schiefer); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dienste p { margin-top: 1.4375rem; font-size: 1.25rem; line-height: 1.3; letter-spacing: -.01em; }
+.care-angebot { width: 32.8125rem; margin: 3.25rem auto 0; font-size: 1.25rem; line-height: 1.8; }
+
+@media (max-width: 639.98px) {
+  .care-intro h1 { position: static; font-size: 1.875rem; }
+  .care-intro .raster { height: auto; padding: 1rem 1.25rem 2.5rem 1.375rem; }
+  .care-p1 { margin-top: 1rem; }
+  .care-p1, .care-bild, .care-p2, .care-text { position: static; width: auto; }
+  .care-bild { width: 17.5rem; height: 11.6875rem; margin: 1.5625rem 0 0 -.125rem; }   /* 280 x 187 */
+  .care-p2 { margin-top: .875rem; }
+  .care-text { margin-top: 2.25rem; }
+  .care-text ul { margin-top: 2.5rem; }
+  .care-schulen, .care-kontakt { margin-top: 2.25rem; }
+
+  .care-dienste { padding: 1rem 1.25rem 2.5rem; }
+  .care-dienste h2 { font-size: 1.875rem; line-height: 1.1; width: 15rem; margin: 0 auto; letter-spacing: -.05em; white-space: normal; }
+  .dienste { width: 17.5rem; margin-top: 1.4375rem; gap: 1.0625rem; }
+  .dienste li { width: 17.5rem; height: auto; min-height: 13.25rem; padding: 1.6875rem 1.125rem 1.5rem; }
+  .dienste svg { width: 2.5rem; height: 2.5rem; }
+  .dienste p { margin-top: 1.6rem; }
+  .care-angebot { width: auto; margin-top: 2.4rem; font-size: 1.125rem; }
+}
+
+/* ==========================================================================
+   Standorte (Wauwil / Menziken)
+   ========================================================================== */
+.seite-standort main { background: var(--hellgrau); }
+.btn-hell { background: var(--hellgrau); font-size: .875rem; letter-spacing: .0875rem; height: 2.5rem; min-width: 13.125rem; cursor: pointer; }  /* 210 x 40 */
+.st-hero img { width: 61.25rem; height: 18.9375rem; object-fit: cover; }        /* 980 x 303 */
+.st-info { color: #000; }
+.st-info .raster { padding: 2.4375rem 0 0 1.125rem; }
+.st-info h1 { font-weight: 400; font-size: 3.5rem; line-height: 1; letter-spacing: -.012em; color: var(--schiefer); }
+.st-menziken .st-info h1 { font-size: 3.125rem; }
+.st-text { width: 56rem; margin-top: 1.9rem; font-size: 1.375rem; line-height: 1.5; }   /* 22/33 */
+.st-text p + p { margin-top: 2.0625rem; }
+.st-text a { color: #000; }
+.st-kacheln { position: relative; display: grid; grid-template-columns: 17.5rem 17.5rem 18.25rem; column-gap: 2.25rem; margin-top: 2.25rem; }
+.st-menziken .st-kacheln { grid-template-columns: 17.5rem 17.5rem 20.5625rem; column-gap: 1.8rem; margin-top: 2rem; }
+.st-kachel { position: relative; height: 16.5625rem; padding: 1.5rem .75rem 0; }  /* 265 px */
+.st-k1 { background: #EEEADF; }
+.st-k2 { background: #E2CBBA; }
+.st-k3 { background: #BBCBC4; padding-left: 1rem; }
+.st-kachel h2 { font-weight: 300; font-size: 1.625rem; line-height: 1.4; }       /* 26/36.4 */
+.st-kachel p { margin-top: 2.375rem; font-size: 1rem; line-height: 1.8; }
+.st-kachel a { color: #000; }
+.st-btn { position: absolute; left: .6875rem; bottom: .6875rem; }
+.st-menziken .st-btn { left: 3.75rem; bottom: auto; top: 18.6875rem; }          /* unter den Kacheln */
+.st-menziken .st-kacheln { margin-bottom: 8.625rem; }
+
+.st-karte { padding: 1.5rem 0 1.375rem; }
+.st-menziken .st-karte { padding-top: 0; }
+.st-karte .raster { height: 28.75rem; background: var(--salbei); }              /* 980 x 460 */
+.karte { position: absolute; left: 2.1875rem; top: .6875rem; width: 56.25rem; height: 23.9375rem; background: #B9C9C2; }   /* 900 x 383 */
+.karte iframe { width: 100%; height: 100%; border: 0; display: block; }
+.karte-platzhalter { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 1.5rem; text-align: center; color: #000; }
+.karte-platzhalter p { font-size: 1.125rem; }
+.karte-platzhalter .karte-hinweis { max-width: 34rem; font-size: .875rem; line-height: 1.5; }
+.karte-platzhalter a { color: #000; }
+.st-btn-unten { position: absolute; left: 22.9375rem; top: 25.5rem; }
+
+@media (max-width: 639.98px) {
+  .st-hero .raster { width: 100%; }
+  .st-hero img { width: 100%; height: 9.4rem; }                                  /* 320 x 188 */
+  .st-info .raster { padding: 1.9375rem .8125rem 0; }
+  .st-info h1, .st-menziken .st-info h1 { font-size: 1.75rem; }
+  .st-text { width: auto; margin-top: .75rem; font-size: 1.125rem; }             /* 18/27 */
+  .st-text p + p { margin-top: 1.6875rem; }
+  .st-kacheln, .st-menziken .st-kacheln { display: flex; flex-direction: column; gap: 1.75rem; margin: 1.75rem 0 0 .125rem; width: 17.5rem; }
+  .st-kachel { height: auto; min-height: 13.125rem; padding: 1rem .8125rem 1.25rem; }
+  .st-k3 { min-height: 15.75rem; padding-bottom: 4rem; }
+  .st-kachel h2 { font-size: 1.375rem; }
+  .st-kachel p { margin-top: 1.75rem; }
+  .st-btn, .st-menziken .st-btn { left: .8125rem; top: auto; bottom: .75rem; }
+  .st-menziken .st-kacheln { margin-bottom: 0; }
+  .st-karte, .st-menziken .st-karte { padding: 1.875rem 0 0; }
+  .st-karte .raster { width: 100%; height: 27rem; }
+  .karte { left: .625rem; top: .625rem; width: 18.75rem; height: 20rem; }
+  .karte-platzhalter p { font-size: 1rem; }
+  .st-btn-unten { left: 50%; transform: translateX(-50%); top: auto; bottom: 1.5rem; }
+}
+
+/* ==========================================================================
+   Webinare
+   ========================================================================== */
+.wb-intro { background: var(--salbei); padding: 2.5rem 0 1.25rem; color: #000; }
+.wb-box { width: 80rem; margin: 0 auto; position: relative; }                   /* 1280 px */
+.wb-intro .wb-box { display: grid; grid-template-columns: 26.375rem 1fr; height: 25rem; }   /* Bild 422 x 400 */
+.wb-bild img { width: 100%; height: 25rem; object-fit: cover; }
+.wb-panel { background: var(--greige); padding: 1.9375rem 0 0 7.125rem; }
+.wb-panel h1 { font-weight: 400; font-size: 2.5rem; line-height: 1.2; letter-spacing: -.05em; }
+.wb-panel p { width: 32.4375rem; margin-top: .75rem; font-size: 1.25rem; line-height: 1.8; }
+.wb-webinar { background: var(--rose-hell); padding: 3rem 0 3.0625rem; color: #000; }
+.wb-webinar .wb-box { display: grid; grid-template-columns: 1fr 33rem; column-gap: 2.8rem; align-items: start; padding-left: 2.5rem; }
+.wb-text h2 { font-weight: 400; font-size: 2.5rem; line-height: 1.1; letter-spacing: -.04em; }
+.wb-text p { margin-top: .4375rem; font-size: 1.25rem; line-height: 1.8; }
+.video { width: 33rem; height: 18.75rem; margin-top: .1875rem; background: var(--schiefer); color: #fff; }   /* 528 x 300 */
+.video iframe { width: 100%; height: 100%; border: 0; display: block; }
+.video-platzhalter { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; padding: 1.25rem; text-align: center; }
+.video-titel { font-size: 1.5rem; line-height: 1.25; }
+.video-play { width: 4.25rem; height: 3rem; padding: 0; border: 0; background: none; cursor: pointer; }
+.video-play svg { width: 100%; height: 100%; fill: #C4302B; }
+.video-play:hover svg { fill: #E62117; }
+.video-hinweis { max-width: 26rem; font-size: .8125rem; line-height: 1.5; }
+.video-hinweis a { color: #fff; }
+
+/* ==========================================================================
+   Partnerschaften
+   ========================================================================== */
+.pa-hero { background: #B5C7BF; }                                              /* Salbei 80 % */
+.pa-hero img { width: 61.25rem; height: 26.125rem; object-fit: cover; }        /* 980 x 418 */
+.pa-info { background: var(--greige); color: #000; }
+.pa-info .raster { padding: 2.3125rem 0 3.5625rem 2.3125rem; }
+.pa-info h1 { font-weight: 300; font-size: 3.5rem; line-height: 1.23; color: var(--schiefer); }
+.pa-name { margin-top: 2.875rem; font-size: 1.5rem; line-height: 1.8; }       /* 24/43.2 */
+.pa-name a { color: #000; }
+.pa-logo { display: block; width: 19.625rem; margin-top: .5rem; }             /* 314 x 178 */
+.pa-logo img { width: 100%; height: 11.125rem; object-fit: cover; }
+
+/* ==========================================================================
+   Textseiten (Impressum, Datenschutz)
+   ========================================================================== */
+.tx-kopf { background: var(--salbei); }
+.tx-kopf .raster { height: 8.6875rem; padding: 1.9375rem 0 0 1.8125rem; }     /* 139 px */
+.tx-kopf h1 { font-weight: 300; font-size: 3.5rem; line-height: 1.23; letter-spacing: -.05em; color: var(--schiefer); }
+.tx-inhalt { background: var(--rose-hell); color: #000; }
+.tx-inhalt .raster { padding: 1.4375rem 0 3.375rem 1.875rem; }
+.tx-inhalt p, .tx-inhalt li { width: 50rem; font-size: 1.25rem; line-height: 1.5; }
+.tx-inhalt p + p, .tx-inhalt p + ul, .tx-inhalt ul + p { margin-top: 1.875rem; }
+.tx-inhalt p + .tx-eng { margin-top: .3125rem; }
+.tx-inhalt a { color: #000; }
+.tx-inhalt h2 { width: 50rem; margin-top: 2.5rem; font-weight: 400; letter-spacing: -.012em; font-size: 1.5rem; line-height: 1.4; }
+.tx-inhalt h3 { width: 50rem; margin-top: 1.875rem; font-weight: 400; letter-spacing: -.012em; font-size: 1.25rem; line-height: 1.5; }
+.tx-inhalt h2 + p, .tx-inhalt h3 + p, .tx-inhalt h2 + h3 { margin-top: .5rem; }
+.tx-inhalt ul { margin: .5rem 0 0; padding-left: 1.75rem; }
+.tx-inhalt li { width: 48.25rem; }
+
+@media (max-width: 639.98px) {
+  .wb-intro { padding: 1.3rem 0 0; }
+  .wb-box { width: auto; }
+  .wb-intro .wb-box { display: flex; flex-direction: column-reverse; height: auto; }
+  .wb-bild img { height: 16.25rem; }                                           /* 320 x 260 */
+  .wb-panel { background: none; padding: 0 1.25rem 0.9375rem; }
+  .wb-panel h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }  /* in der Handy-Version von Wix ausgeblendet */
+  .wb-panel p { width: auto; margin: 0; font-size: 1.125rem; }
+  .wb-webinar { padding: 1.125rem 1.25rem 2.5rem; margin-top: 2.375rem; }
+  .wb-webinar .wb-box { display: block; padding: 0; }
+  .wb-text h2 { font-size: 1.625rem; line-height: 1.1; }
+  .wb-text p { margin-top: .8rem; font-size: 1.125rem; }
+  .video { width: 100%; height: 10rem; margin-top: 1.5rem; }
+  .video-titel { font-size: 1rem; }
+  .video-platzhalter { gap: .5rem; padding: .75rem; }
+  .video-hinweis { font-size: .6875rem; }
+
+  .pa-hero .raster { width: 100%; }
+  .pa-hero img { width: 100%; height: 7.3125rem; }                             /* 320 x 117 */
+  .pa-info .raster { padding: 1.25rem 1.25rem 10.9375rem; }
+  .pa-info h1 { font-size: 1.875rem; width: 13.25rem; }
+  .pa-name { margin-top: 2.4rem; font-size: 1.1875rem; }                       /* 19/34.2 */
+  .pa-logo { width: 14.375rem; margin-top: .5rem; }                            /* 230 x 127 */
+  .pa-logo img { height: 7.9375rem; }
+
+  .tx-kopf .raster { height: 4.125rem; padding: 1.0625rem 1.25rem 0; }
+  .tx-kopf h1 { font-size: 1.75rem; }
+  .tx-inhalt .raster { padding: 1.375rem 1.25rem 2rem; }
+  .tx-inhalt p, .tx-inhalt li, .tx-inhalt h2, .tx-inhalt h3 { width: auto; font-size: 1rem; }
+  .tx-inhalt h2 { font-size: 1.125rem; }
+  .tx-inhalt p + p, .tx-inhalt p + ul, .tx-inhalt ul + p { margin-top: 1.5rem; }
+}
+.pa-info .raster::before, .pa-info .raster::after { content: ""; position: absolute; left: 2.3125rem; right: 3.125rem; height: 1px; background: #9A9A9A; }
+.pa-info .raster::before { top: 8.25rem; }
+.pa-info .raster::after { bottom: 1.25rem; }
+@media (max-width: 639.98px) { .pa-info .raster::before { display: none; } .pa-info .raster::after { left: 1.25rem; right: 1.25rem; bottom: 1.25rem; } }
+
+/* Datenschutz: noch zu prüfende Passagen (Klasse nach Prüfung entfernen) */
+.anpassen { background: #FFF1B8; outline: 2px dashed #C9A100; outline-offset: 3px; }
+.tx-abstand { margin-top: 2.5rem; }
+.tx-inhalt ul + h2, .tx-inhalt p + h2 { margin-top: 2.5rem; }
+.tx-inhalt p + h3 { margin-top: 1.875rem; }
+
+/* ==========================================================================
+   Datenschutzvereinbarung (Einwilligung mit Unterschrift, PDF im Browser)
+   ========================================================================== */
+.dsv-seite { background: var(--rose-hell); padding: 2.5rem 1.25rem 3rem; color: #111; }
+.dsv { max-width: 57.5rem; margin: 0 auto; background: #fff; font-size: 1rem; line-height: 1.55; }
+.dsv header { border-bottom: 1px solid #e6e6e6; background: #fafafa; }
+.dsv .wrap { max-width: 57.5rem; margin: 0 auto; padding: 1.5rem 1rem; }
+.dsv h1 { font-weight: 400; font-size: 1.9rem; margin: 0 0 .375rem; color: var(--schiefer); }
+.dsv .meta { color: #555; font-size: .95rem; margin: 0; }
+.dsv .dsv-main { padding: 1.5rem 0 3rem; }
+.dsv section { margin: 1.375rem 0; }
+.dsv h2 { font-weight: 400; letter-spacing: -.012em; font-size: 1.25rem; margin: 0 0 .625rem; }
+.dsv p { margin: 0 0 .625rem; }
+.dsv ul { margin: .5rem 0 0 1.125rem; padding-left: 1rem; }
+.dsv li { margin: .375rem 0; }
+.dsv a { color: #111; }
+.dsv .box { border: 1px solid #e6e6e6; border-radius: 12px; padding: .875rem 1rem; background: #fff; }
+.dsv .signature { margin-top: .875rem; border-top: 1px dashed #e6e6e6; padding-top: .875rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.dsv .line { display: grid; gap: .5rem; align-content: start; }
+.dsv .line span { color: #555; font-size: .9rem; }
+.dsv .inputlike { min-height: 2.75rem; border: 1px solid #e6e6e6; border-radius: 10px; background: #fff; display: flex; align-items: center; padding: 0 .75rem; }
+.dsv .field { display: grid; gap: .5rem; margin-top: .625rem; }
+.dsv .field label { color: #555; font-size: .9rem; }
+.dsv .textinput { height: 2.75rem; border: 1px solid #e6e6e6; border-radius: 10px; background: #fff; padding: 0 .75rem; font: inherit; font-size: 1rem; }
+.dsv .textinput.required, .dsv .sigbox.required { border-color: #c62828; box-shadow: 0 0 0 3px rgba(198,40,40,.12); background: #ffebee; }
+.dsv .sigbox { border: 1px solid #e6e6e6; border-radius: 10px; background: #fff; overflow: hidden; position: relative; height: 140px; }
+.dsv canvas#sigCanvas { width: 100%; height: 140px; touch-action: none; display: block; }
+.dsv .sig-actions { display: flex; gap: .5rem; margin-top: .5rem; align-items: center; flex-wrap: wrap; }
+.dsv .actions-bottom { display: flex; gap: .625rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; padding-top: .875rem; border-top: 1px solid #e6e6e6; }
+.dsv button { border: 1px solid var(--button-text); background: var(--greige); color: var(--button-text); padding: .625rem .75rem; font: inherit; letter-spacing: .05em; cursor: pointer; }
+.dsv button:hover:not(:disabled) { background: #53625F; color: var(--hellgrau); }
+.dsv button:disabled { opacity: .55; cursor: not-allowed; }
+.dsv .hint { color: #555; font-size: .95rem; }
+.dsv .hint.danger { color: #c62828; }
+body.pdf-exporting [data-hide-in-pdf="true"] { display: none !important; }
+@media (max-width: 639.98px) {
+  .dsv-seite { padding: 1rem .5rem 2rem; }
+  .dsv .signature { grid-template-columns: 1fr; }
+  .dsv .field > div { grid-template-columns: 1fr !important; }
+}
+@media print {
+  .site-header, .site-footer, .menu, .menu-overlay, [data-hide-in-pdf="true"] { display: none !important; }
+  .dsv-seite { background: #fff; padding: 0; }
+}
+.tx-kurz .raster { min-height: 22rem; }
+.tx-kurz .btn { margin-top: .5rem; }

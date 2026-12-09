@@ -1,0 +1,81 @@
+# ==========================================================================
+#  radius-ernaehrung.ch – Apache-Konfiguration (statische Website)
+# ==========================================================================
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset utf-8
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# ---- HTTPS und www erzwingen (ein einziger 301-Sprung) --------------------
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteCond %{HTTP_HOST} ^(?:www\.)?(.+)$ [NC]
+RewriteRule ^ https://www.%1%{REQUEST_URI} [R=301,L,NE]
+
+# ---- 301-Weiterleitungen von den alten Wix-Adressen -----------------------
+RewriteRule ^team-1/?$                       /ueber-uns.html [R=301,L,NC]
+RewriteRule ^about-6/?$                      /zuweisende.html [R=301,L,NC]
+RewriteRule ^services-4/?$                   /angebot.html [R=301,L,NC]
+RewriteRule ^team-3/?$                       /radius-care.html [R=301,L,NC]
+RewriteRule ^contact-5/?$                    /standort-wauwil.html [R=301,L,NC]
+RewriteRule ^kopie-von-standort-wauwil/?$    /standort-menziken.html [R=301,L,NC]
+RewriteRule ^about-5/?$                      /webinare.html [R=301,L,NC]
+RewriteRule ^kopie-von-zuweisende/?$         /partnerschaften.html [R=301,L,NC]
+RewriteRule ^general-5/?$                    /impressum.html [R=301,L,NC]
+RewriteRule ^kopie-von-impressum/?$          /datenschutz.html [R=301,L,NC]
+RewriteRule ^datenschutzvereinbarung/?$      /datenschutzvereinbarung.html [R=301,L,NC]
+RewriteRule ^angebotkontaktformular/?$       /danke.html [R=301,L,NC]
+RewriteRule ^copy-of-angebot-im-aufbau/?$    /angebot.html [R=301,L,NC]
+
+# Nicht übernommene Wix-Reste: Blog, Beiträge, Menüs, Social-Media-Seite, Suche
+RewriteRule ^(blog|post|menus|home|search)(/.*)?$ / [R=301,L,NC]
+
+# Online-Buchung / Shop von Wix -> Kontaktformular
+RewriteRule ^(service-page|book-online|booking-calendar|booking-form|thank-you-page|checkout|cart|cart-page)(/.*)?$ /angebot.html#kontakt [R=301,L,NC,NE]
+
+# ---- Interne Dateien nie ausliefern ---------------------------------------
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule (^|/)\. - [F,L]
+RewriteRule ^(_dev|_referenz|originals)(/|$) - [F,L,NC]
+RewriteRule (^|/)(config|radius-config)(\.sample)?\.php$ - [F,L,NC]
+RewriteRule \.(md|py|sh|bak|log|ini)$ - [F,L,NC]
+</IfModule>
+
+# ---- Sicherheits-Header ---------------------------------------------------
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://www.openstreetmap.org https://www.youtube-nocookie.com; form-action 'self'; base-uri 'self'; frame-ancestors 'self'; object-src 'none'"
+</IfModule>
+
+# ---- Komprimierung ---------------------------------------------------------
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json image/svg+xml text/xml application/xml text/plain application/manifest+json
+</IfModule>
+
+# ---- Caching ---------------------------------------------------------------
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 1 hour"
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/x-icon "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType application/manifest+json "access plus 1 week"
+</IfModule>
+
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType application/manifest+json .webmanifest

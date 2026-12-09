@@ -1,0 +1,874 @@
+{
+ "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "home-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "home-mobile",
+    "box": [
+     73,
+     23,
+     220,
+     114
+    ],
+    "ops": "fill/w_220,h_114,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "partnerschaften-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "radius-care-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "standort-menziken-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "standort-wauwil-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "webinare-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   },
+   {
+    "page": "zuweisende-desktop",
+    "box": [
+     246,
+     14,
+     313,
+     162
+    ],
+    "ops": "fill/w_313,h_162,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_20326c66d9e547cbb9d53054736f0d3b~mv2.png",
+    "alt": "Logo, Radius Praxis für Ernährung"
+   }
+  ],
+  "ar": 1.939,
+  "best": [
+   [
+    8.73263888888889,
+    "_edited (1).png"
+   ],
+   [
+    19.38888888888889,
+    "_edited (2).png"
+   ],
+   [
+    23.390625,
+    "_edited (3).png"
+   ]
+  ]
+ },
+ "9417e9_ae9642b8402e443faf14127486864698~mv2.jpg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     70,
+     863,
+     295,
+     248
+    ],
+    "ops": "crop/x_966,y_0,w_1279,h_1075/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Young%20Businesswomen_edited.jpg",
+    "alt": "Young Businesswomen_edited.jpg"
+   }
+  ],
+  "ar": 2.151,
+  "best": [
+   [
+    1.1996527777777777,
+    "chrome_jjEzxeXbCI.png"
+   ],
+   [
+    77.73958333333333,
+    "two women taking to each other while holding pens_edited.jpg"
+   ],
+   [
+    90.19097222222223,
+    "two women taking to each other while holding pens_edited_edited.jpg"
+   ]
+  ]
+ },
+ "nsplsh_0d7f77c1e6a7489b839b38a086ccea18~mv2.jpg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     405,
+     863,
+     295,
+     248
+    ],
+    "ops": "crop/x_1113,y_714,w_3569,h_3001/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Image%20by%20Christina%20%40%20wocintechchat_com.jpg",
+    "alt": "Image by Christina @ wocintechchat.com"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    55.08159722222222,
+    "3JRU_6839.jpg"
+   ],
+   [
+    55.479166666666664,
+    "4JRU_6839.jpg"
+   ],
+   [
+    56.55034722222222,
+    "Farbwelt.bmp"
+   ]
+  ]
+ },
+ "11062b_acf574ddd70b46e0b38086256ea2ddbc~mv2.jpeg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     740,
+     863,
+     295,
+     248
+    ],
+    "ops": "crop/x_1089,y_0,w_3390,h_3712/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Business%20Meeting%20.jpeg",
+    "alt": "Business Meeting "
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    47.736111111111114,
+    "5JRU_6883.jpg"
+   ],
+   [
+    49.55902777777778,
+    "6JRU_6883.jpg"
+   ],
+   [
+    50.560763888888886,
+    "Farbwelt.bmp"
+   ]
+  ]
+ },
+ "11062b_341714d78f604e349bb08c38eb9ac4e6~mv2.jpeg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     1075,
+     863,
+     295,
+     248
+    ],
+    "ops": "crop/x_359,y_0,w_4730,h_3978/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Hotline%20Consultant.jpeg",
+    "alt": "Hotline Consultant"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    48.41493055555556,
+    "5JRU_6883.jpg"
+   ],
+   [
+    49.74305555555556,
+    "Farbwelt.bmp"
+   ],
+   [
+    52.154513888888886,
+    "6JRU_6883.jpg"
+   ]
+  ]
+ },
+ "9417e9_ab25fb721b384938b82e3da42ff99f91~mv2.jpg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     70,
+     1486,
+     295,
+     248
+    ],
+    "ops": "crop/x_216,y_0,w_3569,h_3000/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Close%20up%20of%20Athlete's%20Body%20Composition%20Analysis%20before%20Fitness%20Activity_%20Woman%20Checking%20bo.jpg",
+    "alt": "Close up of Athlete's Body Composition Analysis before Fitness Activity. Woman Checking bo"
+   }
+  ],
+  "ar": 1.333,
+  "best": [
+   [
+    59.01215277777778,
+    "hands.jpg"
+   ],
+   [
+    76.22048611111111,
+    "inject-blog-service_1727785282949.png"
+   ],
+   [
+    83.98784722222223,
+    "inject-blog-service_1727785282211.png"
+   ]
+  ]
+ },
+ "11062b_13a9a5d1e6fa416b823333ae353912c3~mv2.jpg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     405,
+     1486,
+     295,
+     248
+    ],
+    "ops": "crop/x_695,y_0,w_5329,h_4480/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Meeting%20Room.jpg",
+    "alt": "Meeting Room"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    52.91319444444444,
+    "14JRU_6991.jpg"
+   ],
+   [
+    56.14756944444444,
+    "13JRU_6991.jpg"
+   ],
+   [
+    60.53125,
+    "1JRU_6824.jpg"
+   ]
+  ]
+ },
+ "11062b_a4a8ce10cd884a52a42b6518c527525b~mv2.jpg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     740,
+     1486,
+     295,
+     248
+    ],
+    "ops": "crop/x_1307,y_0,w_3679,h_3096/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "Medical%20Consultation.jpg",
+    "alt": "Medical Consultation"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    34.91840277777778,
+    "4JRU_6839.jpg"
+   ],
+   [
+    36.84027777777778,
+    "Farbwelt.bmp"
+   ],
+   [
+    37.47222222222222,
+    "2JRU_6824.jpg"
+   ]
+  ]
+ },
+ "11062b_1aa8998c8c1942c383eb8f8c81b25324~mv2.jpeg": {
+  "uses": [
+   {
+    "page": "angebot-desktop",
+    "box": [
+     1075,
+     1481,
+     295,
+     248
+    ],
+    "ops": "crop/x_621,y_0,w_4758,h_4000/fill/w_295,h_248,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "A%20man%20looking%20at%20a%20computer%20screen%20and%20smile.jpeg",
+    "alt": "A man looking at a computer screen and smile"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    47.25,
+    "3JRU_6839.jpg"
+   ],
+   [
+    47.920138888888886,
+    "13JRU_6991.jpg"
+   ],
+   [
+    50.98784722222222,
+    "4JRU_6839.jpg"
+   ]
+  ]
+ },
+ "9417e9_0305da827ad34d5ba9c407ec9e5d1ca0~mv2.jpg": {
+  "uses": [
+   {
+    "page": "home-desktop",
+    "box": [
+     0,
+     192,
+     1440,
+     660
+    ],
+    "ops": "fill/w_1440,h_660,al_t,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_0305da827ad34d5ba9c407ec9e5d1ca0~mv2.jpg",
+    "alt": "55JRU_7188_edited.jpg"
+   }
+  ],
+  "ar": 2.0,
+  "best": [
+   [
+    0.3402777777777778,
+    "55JRU_7188_edited.jpg"
+   ],
+   [
+    70.76041666666667,
+    "Reception_edited.jpg"
+   ],
+   [
+    74.61458333333333,
+    "two women taking to each other while holding pens_edited_edited_edited.jpg"
+   ]
+  ]
+ },
+ "9417e9_151a15a22f5a44779d7808078682d3e4~mv2.jpg": {
+  "uses": [
+   {
+    "page": "home-desktop",
+    "box": [
+     230,
+     1892,
+     635,
+     657
+    ],
+    "ops": "crop/x_176,y_0,w_618,h_640/fill/w_618,h_639,al_c,q_85,enc_avif,quality_auto",
+    "name": "breakfast-1663295_960_720.jpg",
+    "alt": "Bild wie eine Person ein gesundes Frühstück geniesst"
+   },
+   {
+    "page": "home-mobile",
+    "box": [
+     55,
+     797,
+     280,
+     344
+    ],
+    "ops": "crop/x_176,y_0,w_618,h_640/fill/w_280,h_344,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "breakfast-1663295_960_720.jpg",
+    "alt": "Bild wie eine Person ein gesundes Frühstück geniesst"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    0.8125,
+    "breakfast-1663295_960_720.jpg"
+   ],
+   [
+    55.697916666666664,
+    "14JRU_6991.jpg"
+   ],
+   [
+    67.03993055555556,
+    "beetroot.jpg"
+   ]
+  ]
+ },
+ "9417e9_4d9149e8219c4d0c8ef90de4c61c9e9b~mv2.jpg": {
+  "uses": [
+   {
+    "page": "home-mobile",
+    "box": [
+     35,
+     162,
+     320,
+     168
+    ],
+    "ops": "crop/x_0,y_0,w_1764,h_926/fill/w_320,h_168,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_4d9149e8219c4d0c8ef90de4c61c9e9b~mv2.jpg",
+    "alt": "Melinda Wessner und Jolanda Arnold"
+   }
+  ],
+  "ar": 2.639,
+  "best": [
+   [
+    0.2795138888888889,
+    "55JRU_7188_edited_edited_edited.jpg"
+   ],
+   [
+    14.706597222222221,
+    "55JRU_7188_edited_edited_edited_edited.jpg"
+   ],
+   [
+    27.98611111111111,
+    "55JRU_7188_edited_edited_edited_edited_edited.jpg"
+   ]
+  ]
+ },
+ "9417e9_ce01028c54ea41dfbf7e3dd129f490bb~mv2.jpg": {
+  "uses": [
+   {
+    "page": "partnerschaften-desktop",
+    "box": [
+     229,
+     192,
+     980,
+     418
+    ],
+    "ops": "crop/x_0,y_309,w_5213,h_1799/fill/w_980,h_418,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "41JRU_7144.jpg",
+    "alt": "41JRU_7144.jpg"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    1.609375,
+    "41JRU_7144.jpg"
+   ],
+   [
+    5.763888888888889,
+    "42JRU_7144.jpg"
+   ],
+   [
+    17.244791666666668,
+    "43JRU_7147.jpg"
+   ]
+  ]
+ },
+ "bcd44d_0d50b74b5fdb442793f58cfa3e831c7f~mv2.jpg": {
+  "uses": [
+   {
+    "page": "partnerschaften-desktop",
+    "box": [
+     264,
+     855,
+     314,
+     178
+    ],
+    "ops": "fill/w_314,h_178,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "PFGM_Logo_farbig.jpg",
+    "alt": "PFGM_Logo_farbig.jpg"
+   }
+  ],
+  "ar": 1.766,
+  "best": [
+   [
+    11.020833333333334,
+    "PFGM_Logo_farbig.jpg"
+   ]
+  ]
+ },
+ "11062b_19e3e6e5e59b43e3a1a63b12b3c7a350~mv2.jpg": {
+  "uses": [
+   {
+    "page": "radius-care-desktop",
+    "box": [
+     258,
+     432,
+     447,
+     298
+    ],
+    "ops": "fill/w_447,h_298,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "11062b_19e3e6e5e59b43e3a1a63b12b3c7a350~mv2.jpg",
+    "alt": "Essen wird auf einem Tablar serviert"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    37.267361111111114,
+    "5JRU_6883.jpg"
+   ],
+   [
+    38.99652777777778,
+    "7JRU_6909.jpg"
+   ],
+   [
+    39.85590277777778,
+    "3JRU_6839.jpg"
+   ]
+  ]
+ },
+ "9417e9_8bf7b33aa8f54dbc970389cfc0c484c7~mv2.jpg": {
+  "uses": [
+   {
+    "page": "standort-menziken-desktop",
+    "box": [
+     230,
+     192,
+     980,
+     303
+    ],
+    "ops": "fill/w_980,h_303,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_8bf7b33aa8f54dbc970389cfc0c484c7~mv2.jpg",
+    "alt": ""
+   },
+   {
+    "page": "standort-wauwil-desktop",
+    "box": [
+     230,
+     192,
+     980,
+     303
+    ],
+    "ops": "fill/w_980,h_303,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_8bf7b33aa8f54dbc970389cfc0c484c7~mv2.jpg",
+    "alt": ""
+   }
+  ],
+  "ar": 2.016,
+  "best": [
+   [
+    0.5607638888888888,
+    "Reception_edited.jpg"
+   ],
+   [
+    70.546875,
+    "55JRU_7188_edited.jpg"
+   ],
+   [
+    85.61284722222223,
+    "two women taking to each other while holding pens_edited_edited_edited.jpg"
+   ]
+  ]
+ },
+ "9417e9_8c7f129dec664b44a66ff5162d290930~mv2.jpg": {
+  "uses": [
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     230,
+     192,
+     980,
+     283
+    ],
+    "ops": "crop/x_0,y_548,w_853,h_244/fill/w_980,h_283,al_c,lg_1,q_80,enc_avif,quality_auto",
+    "name": "9417e9_8c7f129dec664b44a66ff5162d290930~mv2.jpg",
+    "alt": "Essen im Hintergrund auf einem Tisch angerichtet"
+   }
+  ],
+  "ar": 0.664,
+  "best": [
+   [
+    0.9756944444444444,
+    "healthy.jpg"
+   ],
+   [
+    55.348958333333336,
+    "38JRU_7097.jpg"
+   ],
+   [
+    62.0625,
+    "aepfel.jpg"
+   ]
+  ]
+ },
+ "9417e9_c00c03b0fd6349a6a6855bd3e577407a~mv2.jpg": {
+  "uses": [
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     642,
+     975,
+     551,
+     560
+    ],
+    "ops": "crop/x_204,y_0,w_3391,h_3212/fill/w_551,h_560,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_c00c03b0fd6349a6a6855bd3e577407a~mv2.jpg",
+    "alt": "Jolanda Arnold, Ernährungsberaterin BSc SVDE"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    1.4461805555555556,
+    "35JRU_7089.jpg"
+   ],
+   [
+    5.072916666666667,
+    "36JRU_7089.jpg"
+   ],
+   [
+    17.897569444444443,
+    "33JRU_7086.jpg"
+   ]
+  ]
+ },
+ "6ea5b4a88f0b4f91945b40499aa0af00.png": {
+  "uses": [
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     911,
+     2496,
+     25,
+     25
+    ],
+    "ops": "fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "6ea5b4a88f0b4f91945b40499aa0af00.png",
+    "alt": "LinkedIn"
+   },
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     537,
+     4121,
+     25,
+     25
+    ],
+    "ops": "fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "6ea5b4a88f0b4f91945b40499aa0af00.png",
+    "alt": "LinkedIn"
+   }
+  ],
+  "ar": 1.0,
+  "best": [
+   [
+    1.7621527777777777,
+    "logo-schwarz_edited.png"
+   ],
+   [
+    111.72048611111111,
+    "inject-restaurants-menus_1727785299408.png"
+   ],
+   [
+    124.72048611111111,
+    "inject-restaurants-menus_1727785299599.png"
+   ]
+  ]
+ },
+ "9417e9_86e4f22f85bd48d2a0a73e5556800a02~mv2.jpg": {
+  "uses": [
+   {
+    "page": "ueber-uns-desktop",
+    "box": [
+     272,
+     2617,
+     551,
+     549
+    ],
+    "ops": "crop/x_415,y_0,w_3326,h_3120/fill/w_551,h_549,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_86e4f22f85bd48d2a0a73e5556800a02~mv2.jpg",
+    "alt": "Melinda Wessner, Ernährungsberaterin BSc SVDE"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    1.1753472222222223,
+    "39JRU_7118.jpg"
+   ],
+   [
+    8.190972222222221,
+    "40JRU_7118.jpg"
+   ],
+   [
+    26.70138888888889,
+    "34JRU_7086.jpg"
+   ]
+  ]
+ },
+ "11062b_758ecad988ca4429b349476c23d39b2b~mv2.jpg": {
+  "uses": [
+   {
+    "page": "webinare-desktop",
+    "box": [
+     80,
+     232,
+     422,
+     400
+    ],
+    "ops": "fill/w_422,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "11062b_758ecad988ca4429b349476c23d39b2b~mv2.jpg",
+    "alt": "Online-Geschäft"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    45.611111111111114,
+    "43JRU_7147.jpg"
+   ],
+   [
+    45.958333333333336,
+    "41JRU_7144.jpg"
+   ],
+   [
+    46.223958333333336,
+    "44JRU_7147.jpg"
+   ]
+  ]
+ },
+ "9417e9_42bd04c91b1a42e7aa0d373b48a5b403~mv2.jpg": {
+  "uses": [
+   {
+    "page": "zuweisende-desktop",
+    "box": [
+     230,
+     202,
+     980,
+     408
+    ],
+    "ops": "crop/x_0,y_0,w_2436,h_1014/fill/w_980,h_408,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_42bd04c91b1a42e7aa0d373b48a5b403~mv2.jpg",
+    "alt": "Bild der Geschäftsleitung der Radius Praxis für Ernährung"
+   }
+  ],
+  "ar": 1.673,
+  "best": [
+   [
+    0.4010416666666667,
+    "55JRU_7188_edited_edited.jpg"
+   ]
+  ]
+ },
+ "9417e9_bcb013f1cf914af4beaf884b029a29b8~mv2.jpg": {
+  "uses": [
+   {
+    "page": "zuweisende-desktop",
+    "box": [
+     1030,
+     629,
+     179,
+     175
+    ],
+    "ops": "fill/w_179,h_175,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "9417e9_bcb013f1cf914af4beaf884b029a29b8~mv2.jpg",
+    "alt": "Logo, Ernährungsberater/in SVDE"
+   }
+  ],
+  "ar": 1.0,
+  "best": [
+   [
+    0.4184027777777778,
+    "svde_label_d_rgb_.jpg"
+   ],
+   [
+    66.28125,
+    "inject-restaurants-menus_1727785298467.png"
+   ],
+   [
+    68.77777777777777,
+    "favicon-32x32.png"
+   ]
+  ]
+ },
+ "9417e9_d4a1fd3d561a4108847ae65c10ed0186~mv2.jpg": {
+  "uses": [
+   {
+    "page": "zuweisende-desktop",
+    "box": [
+     230,
+     1378,
+     438,
+     450
+    ],
+    "ops": "crop/x_600,y_0,w_3551,h_3648/fill/w_438,h_450,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto",
+    "name": "61JRU_7206.jpg",
+    "alt": "Bild der Geschäftsleitung der Radius Praxis für Ernährung"
+   }
+  ],
+  "ar": 1.506,
+  "best": [
+   [
+    2.8819444444444446,
+    "61JRU_7206.jpg"
+   ],
+   [
+    11.350694444444445,
+    "62JRU_7206.jpg"
+   ],
+   [
+    16.46701388888889,
+    "57JRU_7191.jpg"
+   ]
+  ]
+ }
+}
